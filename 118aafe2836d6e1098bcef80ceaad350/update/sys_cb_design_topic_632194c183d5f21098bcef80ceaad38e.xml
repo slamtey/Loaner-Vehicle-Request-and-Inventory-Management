@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__0261593441394eeca0ab20735d602d74">a32194c183d5f21098bcef80ceaad38b</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"fc2877e353c248ff9a74318c0fcc5d6c","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"fc2877e353c248ff9a74318c0fcc5d6c"}],"goals":[{"name":"primary","trigger_id":"fc2877e353c248ff9a74318c0fcc5d6c","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Hey {0}! Welcome to the Apex Vehicle Service Bot. How can I help you today?\", vaContext.getRequesterLang(), [vaInputs.user.first_name.getDisplayValue()])"},"id":"d6b97399f97a41979f6792ed76a7e0df","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Thank you for using our support chat.\", vaContext.getRequesterLang())"},"id":"3c4a6c5c283447da887686dbb0a38ecf","name":"End","expert_mode":false},{"type":"ChoiceInputPrompt","expression_mode":"simple","metadataScript":"","cardName":"","cardFields":[],"id":"b5c26e386e994d079ff9c1887c0c85af","name":"option to loan a vehicle","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"variable_id":"5f1444c9b9cd4c1ba10c4967bbfece55","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Loan a vehicle\", vaContext.getRequesterLang())"},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"description":""},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"option to request an available loaner vehicle","expression":{"type":"Applicability","mode":"query","value":"option_to_loan_a_vehicle=Request loaner vehicle^ORvaInputs.option_to_loan_a_vehicle=rent a vehicle"},"id":"7be8c7f05bf54ea981cb88c4adab972d","name":"option to request an available loaner vehicle","expert_mode":false}],"id":"0c8de6a943d14330973da962a72ae479","goal_id":"primary","expert_mode":false},{"type":"InputPrompt","variable_id":"a0592d5084b04af2a6882f433a7a3e6e","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:4cde69208355721098bcef80ceaad332:node:688292b2e01741228f2e9a8391d1bf34:field:Message\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":true,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"688292b2e01741228f2e9a8391d1bf34","name":"Text prompt option","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"formatType":"Text","validationScript":"","description":""},{"type":"LibraryCall","library_topic_name":"Loaner Vehicle Request- Catalog Item","library_topic_id":"372c563c835db21098bcef80ceaad38f","library_topic_is_template":false,"parameter-mappings":[{"parameter-name":"catalog_item_id","value":{"type":"String","mode":"string","value":"a42b735e8331221098bcef80ceaad32d"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"execute_contextual_search","value":{"type":"String","mode":"string","value":"false"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"confirm_catalog_item","value":{"type":"String","mode":"string","value":"true"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"show_end_state_card","value":{"type":"String","mode":"string","value":"false"},"metadata":{"type":"True/False","list":false,"items":[],"use_items":false}}],"return-value-mappings":[{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"record_id","main_topic_mapped_variable_name":"record_id1"},{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"record_table","main_topic_mapped_variable_name":"record_table1"},{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"variables","main_topic_mapped_variable_name":"variables1"}],"header_card_fields":[],"id":"677f4d2739944d31b2c8cef8d7ce2f23","name":"Loaner Vehicle Request- Catalog Item","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false},{"type":"RecordOutputPrompt","mode":"query","table":"sc_req_item","fields":["number"],"request_feedback":true,"id":"011421c9eb1c4695b8748ea208f2d5d5","name":"Populate RITM","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"reference_qualifier_condition":"sys_id={{vaInputs.record_id1}}","condition":{"type":"Condition","mode":"glide_query","value":"sys_id={{vaInputs.record_id1}}"}}],"edges":[{"type":"Edge","source_node_id":"b5c26e386e994d079ff9c1887c0c85af","target_node_id":"0c8de6a943d14330973da962a72ae479","id":"5145c23a962c44a9836ef6cd230d2665"},{"type":"Edge","source_node_id":"d6b97399f97a41979f6792ed76a7e0df","target_node_id":"688292b2e01741228f2e9a8391d1bf34","id":"635b65e463194becbc2488b74b318731"},{"type":"Edge","source_node_id":"688292b2e01741228f2e9a8391d1bf34","target_node_id":"b5c26e386e994d079ff9c1887c0c85af","id":"c068dd6edaa4455c89c77493a69839f4"},{"type":"Edge","source_node_id":"0c8de6a943d14330973da962a72ae479","target_node_id":"677f4d2739944d31b2c8cef8d7ce2f23","branch_id":"7be8c7f05bf54ea981cb88c4adab972d","id":"f60959f61efd4c218e9a2b21577ed152","name":"7be8c7f05bf54ea981cb88c4adab972d"},{"type":"Edge","source_node_id":"677f4d2739944d31b2c8cef8d7ce2f23","target_node_id":"011421c9eb1c4695b8748ea208f2d5d5","id":"7de3cbb33ce045e1912fb61084e2ce84"},{"type":"Edge","source_node_id":"011421c9eb1c4695b8748ea208f2d5d5","target_node_id":"3c4a6c5c283447da887686dbb0a38ecf","id":"68e4450737b645dbb75fc0719b1bd176"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Choice","choices":[{"name":"Request loaner vehicle","element":"Request loaner vehicle"},{"name":"rent a vehicle","element":"rent a vehicle"}],"id":"5f1444c9b9cd4c1ba10c4967bbfece55","name":"option_to_loan_a_vehicle","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false,"label":"Option To Loan A Vehicle"},{"type":"String","name":"text_prompt_option","list":false,"id":"a0592d5084b04af2a6882f433a7a3e6e","formatType":"Text","validationScript":"","secure":false,"sensitive":false,"aiInput":false},{"type":"String","name":"record_id1","list":false,"id":"b123f582bf714b7b901dac18ed2e9dab","formatType":"text","metadata":{"libraryMappingType":"output"},"secure":false,"sensitive":false,"aiInput":false},{"type":"String","name":"record_table1","list":false,"id":"9f8099b35d074e80b90aafbe336e4860","formatType":"text","metadata":{"libraryMappingType":"output"},"secure":false,"sensitive":false,"aiInput":false},{"type":"String","name":"variables1","list":false,"id":"f542665bb5be4a5a8f05edcc70c11e2d","formatType":"text","metadata":{"libraryMappingType":"output"},"secure":false,"sensitive":false,"aiInput":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"118aafe2836d6e1098bcef80ceaad350","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"4cde69208355721098bcef80ceaad332","name":"_PRVW__0261593441394eeca0ab20735d602d74","key_phrases":["Loan a vehicle","rent a vehicle","loaner vehicle","loaner","vehicle","rent","vehicle","order a vehicle"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[{"name":null,"visible":false,"sysId":"0a9d30bdebc31110add0ddde23522847"},{"name":null,"visible":false,"sysId":"140e2eda0b203300a1b16c2367673af4"}],"triggerable_by_notification":false,"description":"This topic will help a user (customer or contractor) to loan or rent a vehicle via the Service Portal.","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Loan a vehicle","library":false,"csTopicId":"5d2a75ec8355721098bcef80ceaad33e","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>4cde69208355721098bcef80ceaad332</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "d6b97399f97a41979f6792ed76a7e0df": {
+          "id": "d6b97399f97a41979f6792ed76a7e0df",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Hey "
+                  },
+                  {
+                    "type": "datapill",
+                    "dataPill": {
+                      "value": "{{vaInputs.user.first_name}}",
+                      "displayValue": "Input Variables➛User➛First name"
+                    },
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "text": "! Welcome to the Apex Vehicle Service Bot. How can I help you today?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          }
+        },
+        "3c4a6c5c283447da887686dbb0a38ecf": {
+          "id": "3c4a6c5c283447da887686dbb0a38ecf",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Thank you for using our support chat."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          }
+        },
+        "b5c26e386e994d079ff9c1887c0c85af": {
+          "name": "option to loan a vehicle",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Loan a vehicle"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "5f1444c9b9cd4c1ba10c4967bbfece55",
+          "detailDescription": "",
+          "id": "b5c26e386e994d079ff9c1887c0c85af",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "0c8de6a943d14330973da962a72ae479": {
+          "id": "0c8de6a943d14330973da962a72ae479",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "688292b2e01741228f2e9a8391d1bf34": {
+          "id": "688292b2e01741228f2e9a8391d1bf34",
+          "stepType": "TextPrompt",
+          "name": "Text prompt option",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "You can say something like 'Loan a vehicle' or 'Rent a vehicle'."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "a0592d5084b04af2a6882f433a7a3e6e",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "677f4d2739944d31b2c8cef8d7ce2f23": {
+          "id": "677f4d2739944d31b2c8cef8d7ce2f23",
+          "stepType": "ReusableTopic",
+          "name": "Loaner Vehicle Request- Catalog Item",
+          "fields": [],
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "useTemplateTopic": false,
+          "reusableTopicChoice": "Loaner Vehicle Request- Catalog Item",
+          "reusableTopicId": "372c563c835db21098bcef80ceaad38f",
+          "inputs": {
+            "catalog_item_id": {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "a42b735e8331221098bcef80ceaad32d"
+                    }
+                  ]
+                }
+              ],
+              "mode": "string",
+              "type": "String"
+            },
+            "execute_contextual_search": {
+              "value": "false",
+              "mode": "simple",
+              "type": "String"
+            },
+            "confirm_catalog_item": {
+              "value": "true",
+              "mode": "simple",
+              "type": "String"
+            },
+            "show_end_state_card": {
+              "value": "false",
+              "mode": "simple",
+              "type": "True/False"
+            }
+          },
+          "outputs": [
+            {
+              "id": "b123f582bf714b7b901dac18ed2e9dab",
+              "value": "record_id",
+              "mapping": "record_id1",
+              "preventDisable": false
+            },
+            {
+              "id": "9f8099b35d074e80b90aafbe336e4860",
+              "value": "record_table",
+              "mapping": "record_table1",
+              "preventDisable": false
+            },
+            {
+              "id": "f542665bb5be4a5a8f05edcc70c11e2d",
+              "value": "variables",
+              "mapping": "variables1",
+              "preventDisable": false
+            }
+          ],
+          "variableIds": [
+            "b123f582bf714b7b901dac18ed2e9dab",
+            "9f8099b35d074e80b90aafbe336e4860",
+            "f542665bb5be4a5a8f05edcc70c11e2d"
+          ],
+          "dynamicTopicBlockName": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputDynamicModal": {},
+          "outputDynamicModal": {},
+          "outdatedNote": false,
+          "loading": false
+        },
+        "011421c9eb1c4695b8748ea208f2d5d5": {
+          "id": "011421c9eb1c4695b8748ea208f2d5d5",
+          "stepType": "RecordOutput",
+          "name": "Populate RITM",
+          "variableId": "",
+          "cardTemplate": "General",
+          "cardFields": {},
+          "mode": "script",
+          "tableName": "sc_req_item",
+          "fields": [
+            "number"
+          ],
+          "cardDefinition": {
+            "name": "Record",
+            "value": "General"
+          },
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "condition": {
+            "mode": "glide_query",
+            "value": "sys_id={{vaInputs.record_id1}}"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "5145c23a962c44a9836ef6cd230d2665",
+          "edgeType": "Edge",
+          "source": "b5c26e386e994d079ff9c1887c0c85af",
+          "target": "0c8de6a943d14330973da962a72ae479",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "635b65e463194becbc2488b74b318731",
+          "edgeType": "Edge",
+          "source": "d6b97399f97a41979f6792ed76a7e0df",
+          "target": "688292b2e01741228f2e9a8391d1bf34",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "c068dd6edaa4455c89c77493a69839f4",
+          "edgeType": "Edge",
+          "source": "688292b2e01741228f2e9a8391d1bf34",
+          "target": "b5c26e386e994d079ff9c1887c0c85af",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f60959f61efd4c218e9a2b21577ed152",
+          "edgeType": "Branch",
+          "source": "0c8de6a943d14330973da962a72ae479",
+          "target": "677f4d2739944d31b2c8cef8d7ce2f23",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.option_to_loan_a_vehicle=Request loaner vehicle^ORvaInputs.option_to_loan_a_vehicle=rent a vehicle",
+            "mode": "query"
+          },
+          "label": "option to request an available loaner vehicle"
+        },
+        {
+          "id": "7de3cbb33ce045e1912fb61084e2ce84",
+          "edgeType": "Edge",
+          "source": "677f4d2739944d31b2c8cef8d7ce2f23",
+          "target": "011421c9eb1c4695b8748ea208f2d5d5",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "68e4450737b645dbb75fc0719b1bd176",
+          "edgeType": "Edge",
+          "source": "011421c9eb1c4695b8748ea208f2d5d5",
+          "target": "3c4a6c5c283447da887686dbb0a38ecf",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "5f1444c9b9cd4c1ba10c4967bbfece55": {
+      "id": "5f1444c9b9cd4c1ba10c4967bbfece55",
+      "name": "option_to_loan_a_vehicle",
+      "label": "Option To Loan A Vehicle",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "Request loaner vehicle",
+          "value": "Request loaner vehicle",
+          "checked": true,
+          "meta": {}
+        },
+        {
+          "label": "rent a vehicle",
+          "value": "rent a vehicle",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "b5c26e386e994d079ff9c1887c0c85af",
+      "isHidden": false
+    },
+    "a0592d5084b04af2a6882f433a7a3e6e": {
+      "id": "a0592d5084b04af2a6882f433a7a3e6e",
+      "name": "text_prompt_option",
+      "label": "Text Prompt Option",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc2MzMwNTQ5MTY3OSBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "688292b2e01741228f2e9a8391d1bf34",
+      "isHidden": false
+    },
+    "b123f582bf714b7b901dac18ed2e9dab": {
+      "id": "b123f582bf714b7b901dac18ed2e9dab",
+      "name": "record_id1",
+      "label": "Record_id1",
+      "defaultValue": "record_id",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "677f4d2739944d31b2c8cef8d7ce2f23",
+      "isHidden": false
+    },
+    "9f8099b35d074e80b90aafbe336e4860": {
+      "id": "9f8099b35d074e80b90aafbe336e4860",
+      "name": "record_table1",
+      "label": "Record_table1",
+      "defaultValue": "record_table",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "677f4d2739944d31b2c8cef8d7ce2f23",
+      "isHidden": false
+    },
+    "f542665bb5be4a5a8f05edcc70c11e2d": {
+      "id": "f542665bb5be4a5a8f05edcc70c11e2d",
+      "name": "variables1",
+      "label": "Variables1",
+      "defaultValue": "variables",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "677f4d2739944d31b2c8cef8d7ce2f23",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__0261593441394eeca0ab20735d602d74</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-17 00:08:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>632194c183d5f21098bcef80ceaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cb_design_topic_632194c183d5f21098bcef80ceaad38e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-17 00:08:37</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

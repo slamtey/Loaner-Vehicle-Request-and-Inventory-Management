@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Vertical bar">23051643b7e03010097cb81cde11a910</macroponent>
+        <name>Type of Available Vehicles</name>
+        <properties>{"configVersion":"23.0.0-ci-SNAPSHOT","yAxisHidden":false,"yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"top","showStackedValues":"none","showOverlappingLabels":false,"newReporting":false,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"sourceType":"table","tableOrViewName":"x_1763676_lva_loaner_vehicle_catalog","filterQuery":"status=Available^vehicle_modelANYTHING","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NjM2NzZfbHZhX2xvYW5lcl92ZWhpY2xlX2NhdGFsb2cxNzU3Nzg2NjQyMzYwODQ1MTYxMjguMTUxMDY1Nzc=","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"headerTitle":"Type of Available Vehicles","showBorder":true,"bareBorder":false,"telemetry":"null","showDataPassthrough":false,"metrics":[{"dataSource":"dGFibGV4XzE3NjM2NzZfbHZhX2xvYW5lcl92ZWhpY2xlX2NhdGFsb2cxNzU3Nzg2NjQyMzYwODQ1MTYxMjguMTUxMDY1Nzc=","id":"ZEdGaWJHVjRYekUzTmpNMk56WmZiSFpoWDJ4dllXNWxjbDkyWldocFkyeGxYMk5oZEdGc2IyY3hOelUzTnpnMk5qUXlNell3T0RRMU1UWXhNamd1TVRVeE1EWTFOemM9MTc1Nzc4NjY0MjM2MjkyOTQwMzUuNDE4NTU3ODc5","aggregateFunction":"COUNT","axisId":"primary","numberFormat":{"customFormat":true,"abbreviationEnabled":true,"numberInTooltipsEnabled":true},"durationFormat":{"customFormat":false},"dateFormat":{"customFormat":false},"stringFormat":{"customFormat":false}}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NjM2NzZfbHZhX2xvYW5lcl92ZWhpY2xlX2NhdGFsb2cxNzU3Nzg2NjQyMzYwODQ1MTYxMjguMTUxMDY1Nzc=","groupByField":"sys_created_on","isRange":true,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false}],"sortBy":"value","sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","showMaximumRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"showChangeFrom":"previous","period":"M","dateFormat":"default","showDataTable":false,"chartVariation":"grouped","colorConfig":{"type":"singleColor","values":[{"metric":"ZEdGaWJHVjRYekUzTmpNMk56WmZiSFpoWDJ4dllXNWxjbDkyWldocFkyeGxYMk5oZEdGc2IyY3hOelUzTnpnMk5qUXlNell3T0RRMU1UWXhNamd1TVRVeE1EWTFOemM9MTc1Nzc4NjY0MjM2MjkyOTQwMzUuNDE4NTU3ODc5","color":"de699435d7033100b4964ebfae610331"}]}}</properties>
+        <requested_by/>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-13 17:19:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0de9a96cf6e50ea7f1f5a7c048e4972b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Type of Available Vehicles</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>par_visualization_0de9a96cf6e50ea7f1f5a7c048e4972b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-13 18:04:02</sys_updated_on>
+        <type>Vertical bar</type>
+    </par_visualization>
+</record_update>

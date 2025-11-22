@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_context_profile_topic">
+    <sys_cs_context_profile_topic action="INSERT_OR_UPDATE">
+        <context_profile display_value="Loaner Vehicle Request Chat Experience">4ec66fa38341f21098bcef80ceaad307</context_profile>
+        <sys_class_name>sys_cs_context_profile_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 23:52:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>bd276fa38341f21098bcef80ceaad3d8</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>greeting</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cs_context_profile_topic_bd276fa38341f21098bcef80ceaad3d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 22:35:23</sys_updated_on>
+        <topic display_value="Loan a vehicle">5d2a75ec8355721098bcef80ceaad33e</topic>
+        <topic_type>greeting</topic_type>
+    </sys_cs_context_profile_topic>
+</record_update>

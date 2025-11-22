@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__99a56f8179514c6f8db4299540aef003">7230c2b083d9b21098bcef80ceaad3db</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"909c1b853d2f4cbfab12eba51ad30206","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"909c1b853d2f4cbfab12eba51ad30206"}],"goals":[{"name":"primary","trigger_id":"909c1b853d2f4cbfab12eba51ad30206","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:fcd9b5b88399b21098bcef80ceaad362:node:dd2bdffbb1474140a5f6ead1c328ea47:field:GreetingMsg {0}\", vaContext.getRequesterLang(), [vaInputs.user.first_name.getDisplayValue()])"},"id":"dd2bdffbb1474140a5f6ead1c328ea47","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"74e86a9a248a462aa428edb61257e75d","name":"End","expert_mode":false},{"type":"LibraryCall","library_topic_name":"Request Catalog Item","library_topic_id":"a39acd71c3a3330012d1758a7ff57eb6","library_topic_is_template":false,"parameter-mappings":[{"parameter-name":"catalog_item_id","value":{"type":"String","mode":"string","value":"a42b735e8331221098bcef80ceaad32d"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"execute_contextual_search","value":{"type":"String","mode":"string","value":"false"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"confirm_catalog_item","value":{"type":"String","mode":"string","value":"true"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"show_end_state_card","value":{"type":"String","mode":"string","value":"false"},"metadata":{"type":"True/False","list":false,"items":[],"use_items":false}}],"return-value-mappings":[{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"record_id","main_topic_mapped_variable_name":"record_id"},{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"record_table","main_topic_mapped_variable_name":"record_table"},{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"variables","main_topic_mapped_variable_name":"variables"}],"header_card_fields":[],"id":"6bbb39f20150424dad197cedc81a1d58","name":"Request Catalog Item","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"script","value":"(function execute() {\n    /* Return a quoted string.  For example:\n\n       if (vaInputs.first_name == 'Bill') {\n           return gs.getMessageLang(\"hi there {0}\", vaContext.getRequesterLang(), [vaInputs.first_name]);\n       } else {\n           return gs.getMessageLang(\"how are you {0}\", vaContext.getRequesterLang(), [vaInputs.last_name]);\n       }\n    */\n    var gr = new GlideRecord(vaInputs.record_table);\n    gr.addQuery('sys_id' , vaInputs.record_id);\n    gr.query();\n    gr.next();\n\n    return 'RITM number generated: ' + gr.number;\n})()\n"}],"request_feedback":true,"isCollapsible":true,"id":"4adb528dd35d4b419906c06585077a62","name":"RITM Number","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false}],"edges":[{"type":"Edge","source_node_id":"dd2bdffbb1474140a5f6ead1c328ea47","target_node_id":"6bbb39f20150424dad197cedc81a1d58","id":"127b16f6787849fe98a9043272564a1a"},{"type":"Edge","source_node_id":"6bbb39f20150424dad197cedc81a1d58","target_node_id":"4adb528dd35d4b419906c06585077a62","id":"271563e09f534797bb441efa8843e05a"},{"type":"Edge","source_node_id":"4adb528dd35d4b419906c06585077a62","target_node_id":"74e86a9a248a462aa428edb61257e75d","id":"f56f193aa24741de98bf64cfaaac296a"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"String","name":"record_id","list":false,"id":"8e5af5846f924cd0b713924c58922f39","formatType":"text","metadata":{"libraryMappingType":"output"},"secure":false,"sensitive":false,"aiInput":false},{"type":"String","name":"record_table","list":false,"id":"b6f1cf15ce014c439b3c9c22c2323f50","formatType":"text","metadata":{"libraryMappingType":"output"},"secure":false,"sensitive":false,"aiInput":false},{"type":"String","name":"variables","list":false,"id":"c255bbce05e8427baffdab10ccfef8d5","formatType":"text","metadata":{"libraryMappingType":"output"},"secure":false,"sensitive":false,"aiInput":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"118aafe2836d6e1098bcef80ceaad350","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"fcd9b5b88399b21098bcef80ceaad362","name":"_PRVW__99a56f8179514c6f8db4299540aef003","key_phrases":["Loan or Rent a Vehicle"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"The purpose of this topic is to help the user( contractor or customer) to loan a vehicle here on the chat bot. An alternative to the conventional method of going through the main links.","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Loan or Rent a Vehicle","library":false,"csTopicId":"5b9a393c8399b21098bcef80ceaad391","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>fcd9b5b88399b21098bcef80ceaad362</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "dd2bdffbb1474140a5f6ead1c328ea47": {
+          "id": "dd2bdffbb1474140a5f6ead1c328ea47",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Hi "
+                  },
+                  {
+                    "type": "datapill",
+                    "dataPill": {
+                      "value": "{{vaInputs.user.first_name}}",
+                      "displayValue": "Input Variables➛User➛First name"
+                    },
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "text": "! Welcome to the Chat Bot."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "How may I help you today? You can start by typing ' Loan a vehicle' , ' Rent a vehilce' or you can click on 'Show me everything' ."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          }
+        },
+        "74e86a9a248a462aa428edb61257e75d": {
+          "id": "74e86a9a248a462aa428edb61257e75d",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "6bbb39f20150424dad197cedc81a1d58": {
+          "id": "6bbb39f20150424dad197cedc81a1d58",
+          "stepType": "ReusableTopic",
+          "name": "Request Catalog Item",
+          "fields": [],
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "useTemplateTopic": false,
+          "reusableTopicChoice": "Request Catalog Item",
+          "reusableTopicId": "a39acd71c3a3330012d1758a7ff57eb6",
+          "inputs": {
+            "catalog_item_id": {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "a42b735e8331221098bcef80ceaad32d"
+                    }
+                  ]
+                }
+              ],
+              "mode": "string",
+              "type": "String"
+            },
+            "execute_contextual_search": {
+              "value": "false",
+              "mode": "simple",
+              "type": "String"
+            },
+            "confirm_catalog_item": {
+              "value": "true",
+              "mode": "simple",
+              "type": "String"
+            },
+            "show_end_state_card": {
+              "value": "false",
+              "mode": "simple",
+              "type": "True/False"
+            }
+          },
+          "outputs": [
+            {
+              "id": "8e5af5846f924cd0b713924c58922f39",
+              "value": "record_id",
+              "mapping": "record_id",
+              "preventDisable": false
+            },
+            {
+              "id": "b6f1cf15ce014c439b3c9c22c2323f50",
+              "value": "record_table",
+              "mapping": "record_table",
+              "preventDisable": false
+            },
+            {
+              "id": "c255bbce05e8427baffdab10ccfef8d5",
+              "value": "variables",
+              "mapping": "variables",
+              "preventDisable": false
+            }
+          ],
+          "variableIds": [
+            "8e5af5846f924cd0b713924c58922f39",
+            "b6f1cf15ce014c439b3c9c22c2323f50",
+            "c255bbce05e8427baffdab10ccfef8d5"
+          ],
+          "dynamicTopicBlockName": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputDynamicModal": {},
+          "outputDynamicModal": {},
+          "outdatedNote": false,
+          "loading": false
+        },
+        "4adb528dd35d4b419906c06585077a62": {
+          "id": "4adb528dd35d4b419906c06585077a62",
+          "stepType": "TextOutput",
+          "name": "RITM Number",
+          "secure": false,
+          "value": [
+            {
+              "value": "(function execute() {\n    /* Return a quoted string.  For example:\n\n       if (vaInputs.first_name == 'Bill') {\n           return gs.getMessageLang(\"hi there {0}\", vaContext.getRequesterLang(), [vaInputs.first_name]);\n       } else {\n           return gs.getMessageLang(\"how are you {0}\", vaContext.getRequesterLang(), [vaInputs.last_name]);\n       }\n    */\n    var gr = new GlideRecord(vaInputs.record_table);\n    gr.addQuery('sys_id' , vaInputs.record_id);\n    gr.query();\n    gr.next();\n\n    return 'RITM number generated: ' + gr.number;\n})()\n",
+              "mode": "script"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "127b16f6787849fe98a9043272564a1a",
+          "edgeType": "Edge",
+          "source": "dd2bdffbb1474140a5f6ead1c328ea47",
+          "target": "6bbb39f20150424dad197cedc81a1d58",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "271563e09f534797bb441efa8843e05a",
+          "edgeType": "Edge",
+          "source": "6bbb39f20150424dad197cedc81a1d58",
+          "target": "4adb528dd35d4b419906c06585077a62",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f56f193aa24741de98bf64cfaaac296a",
+          "edgeType": "Edge",
+          "source": "4adb528dd35d4b419906c06585077a62",
+          "target": "74e86a9a248a462aa428edb61257e75d",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "8e5af5846f924cd0b713924c58922f39": {
+      "id": "8e5af5846f924cd0b713924c58922f39",
+      "name": "record_id",
+      "label": "Record_id",
+      "defaultValue": "record_id",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "6bbb39f20150424dad197cedc81a1d58",
+      "isHidden": false
+    },
+    "b6f1cf15ce014c439b3c9c22c2323f50": {
+      "id": "b6f1cf15ce014c439b3c9c22c2323f50",
+      "name": "record_table",
+      "label": "Record_table",
+      "defaultValue": "record_table",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "6bbb39f20150424dad197cedc81a1d58",
+      "isHidden": false
+    },
+    "c255bbce05e8427baffdab10ccfef8d5": {
+      "id": "c255bbce05e8427baffdab10ccfef8d5",
+      "name": "variables",
+      "label": "Variables",
+      "defaultValue": "variables",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "6bbb39f20150424dad197cedc81a1d58",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__99a56f8179514c6f8db4299540aef003</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-16 13:35:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>b230c2b083d9b21098bcef80ceaad3de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cb_design_topic_b230c2b083d9b21098bcef80ceaad3de</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-16 13:35:19</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

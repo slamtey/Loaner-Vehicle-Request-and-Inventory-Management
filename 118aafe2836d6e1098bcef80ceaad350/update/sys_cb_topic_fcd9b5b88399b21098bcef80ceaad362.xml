@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>The purpose of this topic is to help the user( contractor or customer) to loan a vehicle here on the chat bot. An alternative to the conventional method of going through the main links.</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "dd2bdffbb1474140a5f6ead1c328ea47": {
+          "id": "dd2bdffbb1474140a5f6ead1c328ea47",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          }
+        },
+        "74e86a9a248a462aa428edb61257e75d": {
+          "id": "74e86a9a248a462aa428edb61257e75d",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "6bbb39f20150424dad197cedc81a1d58": {
+          "id": "6bbb39f20150424dad197cedc81a1d58",
+          "stepType": "ReusableTopic",
+          "name": "Request Catalog Item",
+          "fields": [],
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "useTemplateTopic": false,
+          "reusableTopicChoice": "Request Catalog Item",
+          "reusableTopicId": "a39acd71c3a3330012d1758a7ff57eb6",
+          "inputs": {
+            "catalog_item_id": {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "a42b735e8331221098bcef80ceaad32d"
+                    }
+                  ]
+                }
+              ],
+              "mode": "string",
+              "type": "String"
+            },
+            "execute_contextual_search": {
+              "value": "false",
+              "mode": "simple",
+              "type": "String"
+            },
+            "confirm_catalog_item": {
+              "value": "true",
+              "mode": "simple",
+              "type": "String"
+            },
+            "show_end_state_card": {
+              "value": "false",
+              "mode": "simple",
+              "type": "True/False"
+            }
+          },
+          "outputs": [
+            {
+              "id": "8e5af5846f924cd0b713924c58922f39",
+              "value": "record_id",
+              "mapping": "record_id",
+              "preventDisable": false
+            },
+            {
+              "id": "b6f1cf15ce014c439b3c9c22c2323f50",
+              "value": "record_table",
+              "mapping": "record_table",
+              "preventDisable": false
+            },
+            {
+              "id": "c255bbce05e8427baffdab10ccfef8d5",
+              "value": "variables",
+              "mapping": "variables",
+              "preventDisable": false
+            }
+          ],
+          "variableIds": [
+            "8e5af5846f924cd0b713924c58922f39",
+            "b6f1cf15ce014c439b3c9c22c2323f50",
+            "c255bbce05e8427baffdab10ccfef8d5"
+          ],
+          "dynamicTopicBlockName": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputDynamicModal": {},
+          "outputDynamicModal": {},
+          "outdatedNote": false,
+          "loading": false
+        },
+        "4adb528dd35d4b419906c06585077a62": {
+          "id": "4adb528dd35d4b419906c06585077a62",
+          "stepType": "TextOutput",
+          "name": "RITM Number",
+          "secure": false,
+          "value": [
+            {
+              "value": "(function execute() {\n    /* Return a quoted string.  For example:\n\n       if (vaInputs.first_name == 'Bill') {\n           return gs.getMessageLang(\"hi there {0}\", vaContext.getRequesterLang(), [vaInputs.first_name]);\n       } else {\n           return gs.getMessageLang(\"how are you {0}\", vaContext.getRequesterLang(), [vaInputs.last_name]);\n       }\n    */\n    var gr = new GlideRecord(vaInputs.record_table);\n    gr.addQuery('sys_id' , vaInputs.record_id);\n    gr.query();\n    gr.next();\n\n    return 'RITM number generated: ' + gr.number;\n})()\n",
+              "mode": "script"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "127b16f6787849fe98a9043272564a1a",
+          "edgeType": "Edge",
+          "source": "dd2bdffbb1474140a5f6ead1c328ea47",
+          "target": "6bbb39f20150424dad197cedc81a1d58",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "271563e09f534797bb441efa8843e05a",
+          "edgeType": "Edge",
+          "source": "6bbb39f20150424dad197cedc81a1d58",
+          "target": "4adb528dd35d4b419906c06585077a62",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f56f193aa24741de98bf64cfaaac296a",
+          "edgeType": "Edge",
+          "source": "4adb528dd35d4b419906c06585077a62",
+          "target": "74e86a9a248a462aa428edb61257e75d",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "8e5af5846f924cd0b713924c58922f39": {
+      "id": "8e5af5846f924cd0b713924c58922f39",
+      "name": "record_id",
+      "label": "Record_id",
+      "defaultValue": "record_id",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "6bbb39f20150424dad197cedc81a1d58",
+      "isHidden": false
+    },
+    "b6f1cf15ce014c439b3c9c22c2323f50": {
+      "id": "b6f1cf15ce014c439b3c9c22c2323f50",
+      "name": "record_table",
+      "label": "Record_table",
+      "defaultValue": "record_table",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "6bbb39f20150424dad197cedc81a1d58",
+      "isHidden": false
+    },
+    "c255bbce05e8427baffdab10ccfef8d5": {
+      "id": "c255bbce05e8427baffdab10ccfef8d5",
+      "name": "variables",
+      "label": "Variables",
+      "defaultValue": "variables",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "preventDisable": false,
+      "nodeId": "6bbb39f20150424dad197cedc81a1d58",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>Loan or Rent a Vehicle</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>Loan or Rent a Vehicle</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-16 13:07:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>fcd9b5b88399b21098bcef80ceaad362</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Loan or Rent a Vehicle</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cb_topic_fcd9b5b88399b21098bcef80ceaad362</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-16 13:37:46</sys_updated_on>
+        <title>Loan or Rent a Vehicle</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=fcd9b5b88399b21098bcef80ceaad362"/>
+</record_update>

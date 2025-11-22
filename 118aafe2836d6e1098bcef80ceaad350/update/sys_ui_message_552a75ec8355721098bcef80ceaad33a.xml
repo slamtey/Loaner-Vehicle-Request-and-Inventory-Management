@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Virtual Agent</application>
+        <code/>
+        <commented_message/>
+        <key>va:topic:4cde69208355721098bcef80ceaad332:node:d6b97399f97a41979f6792ed76a7e0df:field:greetingmsg {0}</key>
+        <language>en</language>
+        <message>Hey {0}! Welcome to the Apex Vehicle Service Bot. How can I help you today? You  can start by saying 'loan a vehicle' or 'rent a vehicle'.</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-15 18:30:15</sys_created_on>
+        <sys_id>552a75ec8355721098bcef80ceaad33a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>va:topic:4cde69208355721098bcef80ceaad332:node:d6b97399f97a41979f6792ed76a7e0df:field:greetingmsg {0}</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_ui_message_552a75ec8355721098bcef80ceaad33a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 18:30:15</sys_updated_on>
+    </sys_ui_message>
+</record_update>

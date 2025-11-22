@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_agent_chat_config">
+    <sp_agent_chat_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <name>Apex Vehicle Services Virtual Agent</name>
+        <order>20</order>
+        <portal>025e496f83db629098bcef80ceaad3e1</portal>
+        <public>false</public>
+        <roles/>
+        <server_script><![CDATA[(function($sp) {
+	return {
+		branding_key: 'apex_vehicle_service_va'	// I added this statement including the intended branding key. See original below 
+		};
+})($sp);
+
+
+// This below,  is the original script. Above script will make custom branding as main branding for your virtual agent.
+
+// (function($sp) {
+//	return {
+//		live_agent_queue: $sp.getDisplayValue('sp_chat_queue')
+//		};
+//	})($sp);]]></server_script>
+        <sys_class_name>sp_agent_chat_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 04:35:43</sys_created_on>
+        <sys_id>e3b7607b8385f21098bcef80ceaad35b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Apex Vehicle Services Virtual Agent</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sp_agent_chat_config_e3b7607b8385f21098bcef80ceaad35b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 14:04:44</sys_updated_on>
+    </sp_agent_chat_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=e3b7607b8385f21098bcef80ceaad35b"/>
+</record_update>
