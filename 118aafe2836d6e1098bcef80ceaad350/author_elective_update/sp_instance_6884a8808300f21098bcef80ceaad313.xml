@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>2</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">a884a8808300f21098bcef80ceaad30e</sp_column>
+        <sp_widget display_value="KB Most Viewed">7d903b52cb30020000f8d856634c9ce3</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 19:40:39</sys_created_on>
+        <sys_id>6884a8808300f21098bcef80ceaad313</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Most Viewed Articles</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sp_instance_6884a8808300f21098bcef80ceaad313</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 19:57:54</sys_updated_on>
+        <title>Most Viewed Articles</title>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"max_number": {
+		"value": null,
+		"displayValue": ""
+	},
+	"kb_category": {
+		"value": "3687cc0c834cb21098bcef80ceaad367",
+		"displayValue": "Apex Vehicle Services"
+	}
+}]]></widget_parameters>
+    </sp_instance>
+    <sys_translated_text action="DELETE" query="documentkey=6884a8808300f21098bcef80ceaad313"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sp_instance_6884a8808300f21098bcef80ceaad313</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance"&gt;&lt;sp_instance action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;class_name/&gt;&lt;color&gt;default&lt;/color&gt;&lt;css/&gt;&lt;glyph/&gt;&lt;id/&gt;&lt;order&gt;2&lt;/order&gt;&lt;roles/&gt;&lt;short_description/&gt;&lt;size&gt;md&lt;/size&gt;&lt;sp_column display_value="1"&gt;a884a8808300f21098bcef80ceaad30e&lt;/sp_column&gt;&lt;sp_widget display_value="KB Most Viewed"&gt;7d903b52cb30020000f8d856634c9ce3&lt;/sp_widget&gt;&lt;sys_class_name&gt;sp_instance&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-12 19:40:39&lt;/sys_created_on&gt;&lt;sys_id&gt;6884a8808300f21098bcef80ceaad313&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Most Viewed Articles&lt;/sys_name&gt;&lt;sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva"&gt;118aafe2836d6e1098bcef80ceaad350&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Loaner Vehicle Request and Inventory"&gt;118aafe2836d6e1098bcef80ceaad350&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_6884a8808300f21098bcef80ceaad313&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-12 19:57:54&lt;/sys_updated_on&gt;&lt;title&gt;Most Viewed Articles&lt;/title&gt;&lt;url/&gt;&lt;widget_parameters&gt;&lt;![CDATA[{
+	"max_number": {
+		"value": null,
+		"displayValue": ""
+	},
+	"kb_category": {
+		"value": "3687cc0c834cb21098bcef80ceaad367",
+		"displayValue": "Apex Vehicle Services"
+	}
+}]]&gt;&lt;/widget_parameters&gt;&lt;/sp_instance&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=6884a8808300f21098bcef80ceaad313"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1760102940</payload_hash>
+        <record_name>Most Viewed Articles</record_name>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 19:57:54</sys_created_on>
+        <sys_id>19786cc48300f21098bcef80ceaad307</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993f817b6c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 19:57:54</sys_updated_on>
+        <type>Instance</type>
+        <update_guid>dd786cc4d100f210dead05fde8253506</update_guid>
+        <update_guid_history>dd786cc4d100f210dead05fde8253506:1760102940,4468a0440100f2106e315ccd6ea4f2c9:1351314781,5475acc0fc00f2105fd1cf0d5f614fa7:1747995421,6484a8802800f2106ad5f3ef63182c21:88095080</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Most Viewed Articles">e889e0488300f21098bcef80ceaad39c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 20:02:30</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance">sp_instance</sys_db_object>
+        <sys_id>17db1d233b8540688669a377f8345c40</sys_id>
+        <sys_metadata>6884a8808300f21098bcef80ceaad313</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Most Viewed Articles</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sp_instance_6884a8808300f21098bcef80ceaad313</sys_update_name>
+        <sys_update_version display_value="sp_instance_6884a8808300f21098bcef80ceaad313">19786cc48300f21098bcef80ceaad307</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 20:02:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

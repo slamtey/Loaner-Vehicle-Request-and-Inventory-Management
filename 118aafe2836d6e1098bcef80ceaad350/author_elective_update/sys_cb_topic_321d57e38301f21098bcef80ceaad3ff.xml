@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="DELETE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description/>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "02b6419c6e804519b2c7dae9da4c05f9": {
+          "id": "02b6419c6e804519b2c7dae9da4c05f9",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "a19d529a9d8f48368fb4849f9b6ba7e8": {
+          "id": "a19d529a9d8f48368fb4849f9b6ba7e8",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "2939c6308f8c48fa974cc8e3b82b7f99": {
+          "id": "2939c6308f8c48fa974cc8e3b82b7f99",
+          "stepType": "ScriptOutput",
+          "name": "Hello first name",
+          "output_type": "single_part",
+          "script": "(function execute() {\n\n    var singleOutMsg = new sn_cs.SinglePartOutMsg();\n    var userFirstName = gs.getUserID().getFirstName();\n    singleOutMsg.setTextPart('Hello ' + userFirstName + '!');\n\n    return singleOutMsg;\n})()\n",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "59bd6bea20174f19bb9f208f6f8acb50": {
+          "id": "59bd6bea20174f19bb9f208f6f8acb50",
+          "stepType": "TextPrompt",
+          "name": "input query",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please let me know what I can help you with? You can say something like, 'request loaner vehicle'."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "aa22998e634740659b0cd0c818a29c04",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "a64636a03c3e40f1afb69483f800bfa8": {
+          "id": "a64636a03c3e40f1afb69483f800bfa8",
+          "stepType": "ScriptOutput",
+          "name": "topic discovery",
+          "output_type": "single_part",
+          "script": "(function execute() {\n    vaSystem.topicDiscovery(vaInputs.input_query);\n})()\n",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "a7a469bb5f954728a770e79c322b7b93",
+          "edgeType": "Edge",
+          "source": "02b6419c6e804519b2c7dae9da4c05f9",
+          "target": "2939c6308f8c48fa974cc8e3b82b7f99",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "660f5c584cbc4108aa347d7899fcb76f",
+          "edgeType": "Edge",
+          "source": "2939c6308f8c48fa974cc8e3b82b7f99",
+          "target": "59bd6bea20174f19bb9f208f6f8acb50",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "801a06cf149e4f70b9ddc082a49a5541",
+          "edgeType": "Edge",
+          "source": "59bd6bea20174f19bb9f208f6f8acb50",
+          "target": "a64636a03c3e40f1afb69483f800bfa8",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "be1e7346b6594390957c2d85a9750e64",
+          "edgeType": "Edge",
+          "source": "a64636a03c3e40f1afb69483f800bfa8",
+          "target": "a19d529a9d8f48368fb4849f9b6ba7e8",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "aa22998e634740659b0cd0c818a29c04": {
+      "id": "aa22998e634740659b0cd0c818a29c04",
+      "name": "input_query",
+      "label": "Input Query",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc2Mjk4OTMyOTU0OCBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "59bd6bea20174f19bb9f208f6f8acb50",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>no show greetings</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>no show greetings</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 23:08:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>321d57e38301f21098bcef80ceaad3ff</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>no show greetings</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cb_topic_321d57e38301f21098bcef80ceaad3ff</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-12 23:39:13</sys_updated_on>
+        <title>no show greetings</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>SETUP_TOPIC</type>
+    </sys_cb_topic>
+    <sys_translated_text action="DELETE" query="documentkey=321d57e38301f21098bcef80ceaad3ff"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sys_cb_topic_321d57e38301f21098bcef80ceaad3ff</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic"><sys_cb_topic action="INSERT_OR_UPDATE"><applicability/><applicability_mode>query</applicability_mode><autopilot_topic>false</autopilot_topic><category/><channels/><connect_queue/><context_profiles/><description/><dialog_acts_enabled>false</dialog_acts_enabled><expose_on_palette>false</expose_on_palette><flexible_conversation_switching>false</flexible_conversation_switching><foundational>false</foundational><graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "02b6419c6e804519b2c7dae9da4c05f9": {
+          "id": "02b6419c6e804519b2c7dae9da4c05f9",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "a19d529a9d8f48368fb4849f9b6ba7e8": {
+          "id": "a19d529a9d8f48368fb4849f9b6ba7e8",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "2939c6308f8c48fa974cc8e3b82b7f99": {
+          "id": "2939c6308f8c48fa974cc8e3b82b7f99",
+          "stepType": "ScriptOutput",
+          "name": "Hello first name",
+          "output_type": "single_part",
+          "script": "(function execute() {\n\n    var singleOutMsg = new sn_cs.SinglePartOutMsg();\n    var userFirstName = gs.getUserID().getFirstName();\n    singleOutMsg.setTextPart('Hello ' + userFirstName + '!');\n\n    return singleOutMsg;\n})()\n",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "59bd6bea20174f19bb9f208f6f8acb50": {
+          "id": "59bd6bea20174f19bb9f208f6f8acb50",
+          "stepType": "TextPrompt",
+          "name": "input query",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please let me know what I can help you with? You can say something like, 'request loaner vehicle'."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "aa22998e634740659b0cd0c818a29c04",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "a64636a03c3e40f1afb69483f800bfa8": {
+          "id": "a64636a03c3e40f1afb69483f800bfa8",
+          "stepType": "ScriptOutput",
+          "name": "topic discovery",
+          "output_type": "single_part",
+          "script": "(function execute() {\n    vaSystem.topicDiscovery(vaInputs.input_query);\n})()\n",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "a7a469bb5f954728a770e79c322b7b93",
+          "edgeType": "Edge",
+          "source": "02b6419c6e804519b2c7dae9da4c05f9",
+          "target": "2939c6308f8c48fa974cc8e3b82b7f99",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "660f5c584cbc4108aa347d7899fcb76f",
+          "edgeType": "Edge",
+          "source": "2939c6308f8c48fa974cc8e3b82b7f99",
+          "target": "59bd6bea20174f19bb9f208f6f8acb50",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "801a06cf149e4f70b9ddc082a49a5541",
+          "edgeType": "Edge",
+          "source": "59bd6bea20174f19bb9f208f6f8acb50",
+          "target": "a64636a03c3e40f1afb69483f800bfa8",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "be1e7346b6594390957c2d85a9750e64",
+          "edgeType": "Edge",
+          "source": "a64636a03c3e40f1afb69483f800bfa8",
+          "target": "a19d529a9d8f48368fb4849f9b6ba7e8",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "aa22998e634740659b0cd0c818a29c04": {
+      "id": "aa22998e634740659b0cd0c818a29c04",
+      "name": "input_query",
+      "label": "Input Query",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc2Mjk4OTMyOTU0OCBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "59bd6bea20174f19bb9f208f6f8acb50",
+      "isHidden": false
+    }
+  }
+}</graph><key_phrases>no show greetings</key_phrases><library>false</library><live_agent>false</live_agent><model_type>nlu_keyword</model_type><modify_confirmation_enabled>false</modify_confirmation_enabled><name>no show greetings</name><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider/><palette_label/><roles/><root_topic_id/><secure_custom_input_control>false</secure_custom_input_control><source_topic_id/><sys_class_name>sys_cb_topic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-12 23:08:41</sys_created_on><sys_domain>global</sys_domain><sys_id>321d57e38301f21098bcef80ceaad3ff</sys_id><sys_mod_count>2</sys_mod_count><sys_name>no show greetings</sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope><sys_update_name>sys_cb_topic_321d57e38301f21098bcef80ceaad3ff</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-12 23:39:13</sys_updated_on><title>no show greetings</title><triggerable_by_notification>false</triggerable_by_notification><type>SETUP_TOPIC</type></sys_cb_topic><sys_translated_text action="delete_multiple" query="documentkey=321d57e38301f21098bcef80ceaad3ff"/></record_update>]]></payload>
+        <payload_hash>-2092699227</payload_hash>
+        <record_name>no show greetings</record_name>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 23:39:13</sys_created_on>
+        <sys_id>8e14abaf8301f21098bcef80ceaad309</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a7a7006020000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-12 23:39:13</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>7514abaf5601f21043a79dd01e975409</update_guid>
+        <update_guid_history>7514abaf5601f21043a79dd01e975409:-2092699227,a8df136b5601f21045320400e6d59e4f:-79618479,321d97e3e701f210e900232f5b119303:-1949021116</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-15 16:41:21</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic">sys_cb_topic</sys_db_object>
+        <sys_id>2bcff82e5bec4421bc678dbab7c88211</sys_id>
+        <sys_metadata>321d57e38301f21098bcef80ceaad3ff</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>no show greetings</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_321d57e38301f21098bcef80ceaad3ff</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_321d57e38301f21098bcef80ceaad3ff">8e14abaf8301f21098bcef80ceaad309</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 16:41:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

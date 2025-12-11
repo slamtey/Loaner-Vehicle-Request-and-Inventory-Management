@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="DELETE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>The purpose of this topic is to help a user order a loaner vehicle via the now assist virtual agent.</description>
+        <dialog_acts_enabled>true</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{"graph_api_version":"1.0.78","variables":{},"goals":{"primary":{"id":"primary","trigger":{"type":"primary"},"name":"primary","applicability":"","description":"","nodes":{"de0eb7b0ccf3452a9271b00354e94224":{"id":"de0eb7b0ccf3452a9271b00354e94224","stepType":"Start","name":"Start","greetingResponse":{"mode":"simple","value":""}},"08d261e07e0d4dd6a3ea2b194bc8cc3e":{"id":"08d261e07e0d4dd6a3ea2b194bc8cc3e","stepType":"TerminateGoal","name":"End","confirmationMessage":{"mode":"simple","value":""}}},"edges":[{"id":"16cc5aaf14a647d8ac382d14e6a68bab","edgeType":"Edge","source":"de0eb7b0ccf3452a9271b00354e94224","target":"08d261e07e0d4dd6a3ea2b194bc8cc3e","sourcePort":"","targetPort":""}]}}}</graph>
+        <key_phrases>Loaner Vehicle</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>true</modify_confirmation_enabled>
+        <name>Loaner Vehicle</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-02 01:54:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>cf30b74a8358f21098bcef80ceaad3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Vehicle</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cb_topic_cf30b74a8358f21098bcef80ceaad3b3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-02 01:54:18</sys_updated_on>
+        <title>Loaner Vehicle</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="DELETE" query="documentkey=cf30b74a8358f21098bcef80ceaad3b3"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sys_cb_topic_cf30b74a8358f21098bcef80ceaad3b3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic"><sys_cb_topic action="INSERT_OR_UPDATE"><applicability/><applicability_mode>query</applicability_mode><autopilot_topic>false</autopilot_topic><category/><channels/><connect_queue/><context_profiles/><description>The purpose of this topic is to help a user order a loaner vehicle via the now assist virtual agent.</description><dialog_acts_enabled>true</dialog_acts_enabled><expose_on_palette>false</expose_on_palette><flexible_conversation_switching>false</flexible_conversation_switching><foundational>false</foundational><graph>{"graph_api_version":"1.0.78","variables":{},"goals":{"primary":{"id":"primary","trigger":{"type":"primary"},"name":"primary","applicability":"","description":"","nodes":{"de0eb7b0ccf3452a9271b00354e94224":{"id":"de0eb7b0ccf3452a9271b00354e94224","stepType":"Start","name":"Start","greetingResponse":{"mode":"simple","value":""}},"08d261e07e0d4dd6a3ea2b194bc8cc3e":{"id":"08d261e07e0d4dd6a3ea2b194bc8cc3e","stepType":"TerminateGoal","name":"End","confirmationMessage":{"mode":"simple","value":""}}},"edges":[{"id":"16cc5aaf14a647d8ac382d14e6a68bab","edgeType":"Edge","source":"de0eb7b0ccf3452a9271b00354e94224","target":"08d261e07e0d4dd6a3ea2b194bc8cc3e","sourcePort":"","targetPort":""}]}}}</graph><key_phrases>Loaner Vehicle</key_phrases><library>false</library><live_agent>false</live_agent><model_type>nlu_keyword</model_type><modify_confirmation_enabled>true</modify_confirmation_enabled><name>Loaner Vehicle</name><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider/><palette_label/><roles/><root_topic_id/><secure_custom_input_control>false</secure_custom_input_control><source_topic_id/><sys_class_name>sys_cb_topic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-02 01:54:18</sys_created_on><sys_domain>global</sys_domain><sys_id>cf30b74a8358f21098bcef80ceaad3b3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Loaner Vehicle</sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope><sys_update_name>sys_cb_topic_cf30b74a8358f21098bcef80ceaad3b3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-02 01:54:18</sys_updated_on><title>Loaner Vehicle</title><triggerable_by_notification>false</triggerable_by_notification><type>STANDARD</type></sys_cb_topic><sys_translated_text action="delete_multiple" query="documentkey=cf30b74a8358f21098bcef80ceaad3b3"/></record_update>]]></payload>
+        <payload_hash>-190230521</payload_hash>
+        <record_name>Loaner Vehicle</record_name>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-02 01:54:18</sys_created_on>
+        <sys_id>833073ce8358f21098bcef80ceaad346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199a2a0997c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-02 01:54:18</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>8f30b74aec58f210b3f42fa54605cbb5</update_guid>
+        <update_guid_history>8f30b74aec58f210b3f42fa54605cbb5:-190230521</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-16 00:05:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic">sys_cb_topic</sys_db_object>
+        <sys_id>08ae7c94e8384d03880490baf159ad41</sys_id>
+        <sys_metadata>cf30b74a8358f21098bcef80ceaad3b3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Vehicle</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_cf30b74a8358f21098bcef80ceaad3b3</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_cf30b74a8358f21098bcef80ceaad3b3">833073ce8358f21098bcef80ceaad346</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-16 00:05:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

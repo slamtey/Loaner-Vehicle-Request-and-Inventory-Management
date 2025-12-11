@@ -2,7 +2,7 @@
     <item_option_new action="INSERT_OR_UPDATE">
         <active>true</active>
         <attributes/>
-        <cat_item display_value="Return Reschedule ">0fe754ee83b1221098bcef80ceaad3ac</cat_item>
+        <cat_item display_value="Loaner Vehicle Return Reschedule Request">0fe754ee83b1221098bcef80ceaad3ac</cat_item>
         <category/>
         <choice_direction>down</choice_direction>
         <choice_field/>
@@ -17,7 +17,7 @@
         <display_title>false</display_title>
         <do_not_select_first>false</do_not_select_first>
         <dynamic_default_value/>
-        <dynamic_ref_qual/>
+        <dynamic_ref_qual display_value="Sender">2fd8e97bef3221002841f7f775c0fbc1</dynamic_ref_qual>
         <dynamic_value_dot_walk_path/>
         <dynamic_value_field/>
         <enable_also_request_for>false</enable_also_request_for>
@@ -58,10 +58,8 @@
         <record/>
         <record_producer_table/>
         <reference>x_1763676_lva_vehicle_tracker</reference>
-        <reference_qual>request_numberSAMEASrequest_number^EQ</reference_qual>
-        <reference_qual_condition table="x_1763676_lva_vehicle_tracker">request_numberSAMEASrequest_number^EQ<item endquery="false" field="request_number" goto="false" newquery="false" operator="SAMEAS" or="false" value="request_number"/>
-            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
-        </reference_qual_condition>
+        <reference_qual>javascript:gs.getUser();</reference_qual>
+        <reference_qual_condition/>
         <rich_text/>
         <roles_to_use_also_request_for/>
         <save_script><![CDATA[/** This script is executed before the Record is generated
@@ -81,14 +79,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-05-31 17:16:32</sys_created_on>
         <sys_id>418cd8a683f1221098bcef80ceaad35d</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>Vehicle Request or Tracking Number</sys_name>
         <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
         <sys_policy/>
         <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
         <sys_update_name>item_option_new_418cd8a683f1221098bcef80ceaad35d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-05-31 17:21:07</sys_updated_on>
+        <sys_updated_on>2025-06-02 00:25:05</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>
@@ -96,7 +94,7 @@
         <ui_page/>
         <unique>false</unique>
         <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
+        <use_reference_qualifier>advanced</use_reference_qualifier>
         <validate_regex/>
         <variable_name/>
         <variable_set/>

@@ -2,7 +2,7 @@
     <item_option_new action="INSERT_OR_UPDATE">
         <active>true</active>
         <attributes/>
-        <cat_item display_value="Return Reschedule ">0fe754ee83b1221098bcef80ceaad3ac</cat_item>
+        <cat_item display_value="Loaner Vehicle Return Reschedule Request">0fe754ee83b1221098bcef80ceaad3ac</cat_item>
         <category/>
         <choice_direction>down</choice_direction>
         <choice_field/>

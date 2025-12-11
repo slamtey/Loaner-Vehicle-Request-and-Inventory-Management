@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>1</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">0f01d048838cb21098bcef80ceaad3e1</sp_column>
+        <sp_widget display_value="KB Article Comments">fb9f640347332100ba13a5554ee4908e</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 18:15:37</sys_created_on>
+        <sys_id>0f01d048838cb21098bcef80ceaad3e8</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>KB comments</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sp_instance_0f01d048838cb21098bcef80ceaad3e8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 19:00:12</sys_updated_on>
+        <title>KB comments</title>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"show_star_rating": {
+		"value": "Use system properties",
+		"displayValue": "Use system properties"
+	},
+	"show_user_feedback": {
+		"value": "Use system properties",
+		"displayValue": "Use system properties"
+	}
+}]]></widget_parameters>
+    </sp_instance>
+    <sys_translated_text action="DELETE" query="documentkey=0f01d048838cb21098bcef80ceaad3e8"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sp_instance_0f01d048838cb21098bcef80ceaad3e8</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance"&gt;&lt;sp_instance action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;class_name/&gt;&lt;color&gt;default&lt;/color&gt;&lt;css/&gt;&lt;glyph/&gt;&lt;id/&gt;&lt;order&gt;1&lt;/order&gt;&lt;roles/&gt;&lt;short_description/&gt;&lt;size&gt;md&lt;/size&gt;&lt;sp_column display_value="1"&gt;0f01d048838cb21098bcef80ceaad3e1&lt;/sp_column&gt;&lt;sp_widget display_value="KB Article Comments"&gt;fb9f640347332100ba13a5554ee4908e&lt;/sp_widget&gt;&lt;sys_class_name&gt;sp_instance&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-12 18:15:37&lt;/sys_created_on&gt;&lt;sys_id&gt;0f01d048838cb21098bcef80ceaad3e8&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;KB comments&lt;/sys_name&gt;&lt;sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva"&gt;118aafe2836d6e1098bcef80ceaad350&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Loaner Vehicle Request and Inventory"&gt;118aafe2836d6e1098bcef80ceaad350&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_0f01d048838cb21098bcef80ceaad3e8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-12 19:00:12&lt;/sys_updated_on&gt;&lt;title&gt;KB comments&lt;/title&gt;&lt;url/&gt;&lt;widget_parameters&gt;&lt;![CDATA[{
+	"show_star_rating": {
+		"value": "Use system properties",
+		"displayValue": "Use system properties"
+	},
+	"show_user_feedback": {
+		"value": "Use system properties",
+		"displayValue": "Use system properties"
+	}
+}]]&gt;&lt;/widget_parameters&gt;&lt;/sp_instance&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=0f01d048838cb21098bcef80ceaad3e8"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-939059410</payload_hash>
+        <record_name>KB comments</record_name>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 19:00:12</sys_created_on>
+        <sys_id>4c4b988483ccb21098bcef80ceaad31d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993f4ca8c80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 19:00:12</sys_updated_on>
+        <type>Instance</type>
+        <update_guid>044b98840bccb21099b4b73799575a1d</update_guid>
+        <update_guid_history>044b98840bccb21099b4b73799575a1d:-939059410,fd0a5044d8ccb210b6a58a95ec73bbf3:-841275507,f8325c88ef8cb21092ba65be73b76400:-743491604,7b811c48e68cb210c2809b2048de5fdf:-841275507,8f01d0488e8cb210bacf7d799d8acfe9:-1786713895</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="KB comments">6d4b104483ccb21098bcef80ceaad35f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 19:00:18</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance">sp_instance</sys_db_object>
+        <sys_id>03e1c35ed2684d93803047be62101fb1</sys_id>
+        <sys_metadata>0f01d048838cb21098bcef80ceaad3e8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>KB comments</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sp_instance_0f01d048838cb21098bcef80ceaad3e8</sys_update_name>
+        <sys_update_version display_value="sp_instance_0f01d048838cb21098bcef80ceaad3e8">4c4b988483ccb21098bcef80ceaad31d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 19:00:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

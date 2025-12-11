@@ -6,7 +6,7 @@
         <action_target_ref display_value="xpath">8d939e558395761098bcef80ceaad36d</action_target_ref>
         <active>true</active>
         <content><![CDATA[Fill out the required information on this form without missing any field marked with asterisk (*).]]></content>
-        <guide display_value="Rent a Car Form Submission Tour">412212918395761098bcef80ceaad3a8</guide>
+        <guide/>
         <implicit>false</implicit>
         <link/>
         <name/>

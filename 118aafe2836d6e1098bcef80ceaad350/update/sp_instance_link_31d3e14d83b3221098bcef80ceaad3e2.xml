@@ -16,7 +16,7 @@
         <short_description>Browse and search for vehicle articles and showroom updates.</short_description>
         <size>md</size>
         <sp_column display_value="3">36b365c983b3221098bcef80ceaad395</sp_column>
-        <sp_page display_value="apex_vehicle_services_kb_view_2">6884ec408300f21098bcef80ceaad3e2</sp_page>
+        <sp_page display_value="apex_vehicle_services_knowledge_base">6884ec408300f21098bcef80ceaad3e2</sp_page>
         <sp_widget display_value="Icon Link">3caa67afcb13020000f8d856634c9c2e</sp_widget>
         <sys_class_name>sp_instance_link</sys_class_name>
         <sys_created_by>admin</sys_created_by>

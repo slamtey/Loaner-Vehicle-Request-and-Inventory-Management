@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>primary</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>1</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="2">0301d048838cb21098bcef80ceaad3eb</sp_column>
+        <sp_widget display_value="KB also in Category">fe8ee752cb30020000f8d856634c9cb4</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 18:15:37</sys_created_on>
+        <sys_id>0701d048838cb21098bcef80ceaad3ed</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>KB Also in Topic</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sp_instance_0701d048838cb21098bcef80ceaad3ed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 18:20:39</sys_updated_on>
+        <title>KB Also in Topic</title>
+        <url/>
+        <widget_parameters/>
+    </sp_instance>
+    <sys_translated_text action="DELETE" query="documentkey=0701d048838cb21098bcef80ceaad3ed"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sp_instance_0701d048838cb21098bcef80ceaad3ed</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance"><sp_instance action="INSERT_OR_UPDATE"><active>true</active><class_name/><color>primary</color><css/><glyph/><id/><order>1</order><roles/><short_description/><size>md</size><sp_column display_value="2">0301d048838cb21098bcef80ceaad3eb</sp_column><sp_widget display_value="KB also in Category">fe8ee752cb30020000f8d856634c9cb4</sp_widget><sys_class_name>sp_instance</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 18:15:37</sys_created_on><sys_id>0701d048838cb21098bcef80ceaad3ed</sys_id><sys_mod_count>2</sys_mod_count><sys_name>KB Also in Topic</sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope><sys_update_name>sp_instance_0701d048838cb21098bcef80ceaad3ed</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 18:20:39</sys_updated_on><title>KB Also in Topic</title><url/><widget_parameters/></sp_instance><sys_translated_text action="delete_multiple" query="documentkey=0701d048838cb21098bcef80ceaad3ed"/></record_update>]]></payload>
+        <payload_hash>1382061217</payload_hash>
+        <record_name>KB Also in Topic</record_name>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 18:20:39</sys_created_on>
+        <sys_id>7c325c88838cb21098bcef80ceaad305</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993f2871940000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 18:20:39</sys_updated_on>
+        <type>Instance</type>
+        <update_guid>34325c88f18cb210087a5c59914c8205</update_guid>
+        <update_guid_history>34325c88f18cb210087a5c59914c8205:1382061217,c4a19848bc8cb210ac9f08c800c90f91:-1248774493,c701d048588cb2109149d6ce9319a9ee:328335108</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="KB Also in Topic">802ad40483ccb21098bcef80ceaad377</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 18:55:17</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance">sp_instance</sys_db_object>
+        <sys_id>01e7a4fad10543559843f13f3ab0b069</sys_id>
+        <sys_metadata>0701d048838cb21098bcef80ceaad3ed</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>KB Also in Topic</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sp_instance_0701d048838cb21098bcef80ceaad3ed</sys_update_name>
+        <sys_update_version display_value="sp_instance_0701d048838cb21098bcef80ceaad3ed">7c325c88838cb21098bcef80ceaad305</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 18:55:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

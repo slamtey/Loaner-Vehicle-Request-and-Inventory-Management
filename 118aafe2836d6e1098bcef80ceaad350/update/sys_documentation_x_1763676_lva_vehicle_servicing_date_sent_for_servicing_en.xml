@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="date_sent_for_servicing" label="Date Sent for Servicing" language="en" table="x_1763676_lva_vehicle_servicing">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>date_sent_for_servicing</element>
+            <help/>
+            <hint/>
+            <label>Date Sent for Servicing</label>
+            <language>en</language>
+            <name>x_1763676_lva_vehicle_servicing</name>
+            <plural>Date Sent for Servicings</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 16:46:23</sys_created_on>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>Date Sent for Servicing</sys_name>
+            <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+            <sys_update_name>sys_documentation_x_1763676_lva_vehicle_servicing_date_sent_for_servicing_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-26 12:18:13</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

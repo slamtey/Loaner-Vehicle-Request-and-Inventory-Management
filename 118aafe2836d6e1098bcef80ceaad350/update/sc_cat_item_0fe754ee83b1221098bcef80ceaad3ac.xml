@@ -4,17 +4,17 @@
         <active>true</active>
         <availability>on_desktop</availability>
         <billable>false</billable>
-        <category display_value="Loaner Vehicle">bb799c2283f1221098bcef80ceaad379</category>
-        <checked_out/>
+        <category display_value="Loaner Vehicle Reschedule Request">bb799c2283f1221098bcef80ceaad379</category>
+        <checked_out>false</checked_out>
         <cost>0</cost>
         <custom_cart/>
-        <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>
+        <delivery_plan/>
         <delivery_plan_script/>
         <delivery_time>1970-01-03 00:00:00</delivery_time>
         <description/>
         <display_price_property>non_zero</display_price_property>
         <entitlement_script/>
-        <flow_designer_flow/>
+        <flow_designer_flow display_value="Loaner Vehicle Return Reschedule Request Date Update">2768614e83622a1098bcef80ceaad31f</flow_designer_flow>
         <fulfillment_automation_level>unspecified</fulfillment_automation_level>
         <group/>
         <hide_sp>false</hide_sp>
@@ -29,7 +29,7 @@
         <mobile_picture/>
         <mobile_picture_type>use_desktop_picture</mobile_picture_type>
         <model/>
-        <name>Return Reschedule </name>
+        <name>Loaner Vehicle Return Reschedule Request</name>
         <no_attachment_v2>false</no_attachment_v2>
         <no_cart>false</no_cart>
         <no_cart_v2>false</no_cart_v2>
@@ -58,29 +58,29 @@
         <sc_ic_item_staging/>
         <sc_ic_version/>
         <sc_template/>
-        <short_description>Loaner Vehicle  Return Reschedule Request</short_description>
+        <short_description>Submit a request to reschedule your vehicle return</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
-        <state/>
+        <state>published</state>
         <sys_class_name>sc_cat_item</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-05-31 16:52:06</sys_created_on>
         <sys_id>0fe754ee83b1221098bcef80ceaad3ac</sys_id>
-        <sys_mod_count>13</sys_mod_count>
-        <sys_name>Return Reschedule </sys_name>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_name>Loaner Vehicle Return Reschedule Request</sys_name>
         <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
         <sys_policy/>
         <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
         <sys_update_name>sc_cat_item_0fe754ee83b1221098bcef80ceaad3ac</sys_update_name>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2025-06-01 12:23:48</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-20 12:26:36</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>13</version>
+        <version>22</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>

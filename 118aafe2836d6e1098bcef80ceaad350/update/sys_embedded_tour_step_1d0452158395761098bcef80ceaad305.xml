@@ -6,7 +6,7 @@
         <action_target_ref display_value="xpath">c90452158395761098bcef80ceaad303</action_target_ref>
         <active>true</active>
         <content><![CDATA[After completing filling out the form with all required information, click here to place your order.]]></content>
-        <guide display_value="Rent a Car Form Submission Tour">412212918395761098bcef80ceaad3a8</guide>
+        <guide/>
         <implicit>false</implicit>
         <link/>
         <name/>

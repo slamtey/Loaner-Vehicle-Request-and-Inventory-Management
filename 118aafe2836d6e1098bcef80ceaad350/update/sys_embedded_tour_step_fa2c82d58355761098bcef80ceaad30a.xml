@@ -6,7 +6,7 @@
         <action_target_ref display_value="xpath">ba2c82d58355761098bcef80ceaad308</action_target_ref>
         <active>true</active>
         <content><![CDATA[Click here to see a list of all available vehicles. You can take note of the available vehicle that you want for when you are submitting your order.]]></content>
-        <guide display_value="Apex Vehicle Services Tour- Submit Order Tour">de38ca958355761098bcef80ceaad308</guide>
+        <guide display_value="Rent a Car Tour">de38ca958355761098bcef80ceaad308</guide>
         <implicit>false</implicit>
         <link/>
         <name/>

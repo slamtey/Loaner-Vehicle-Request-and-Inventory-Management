@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1763676_lva_vehicle_tracker" version="2" view="">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1636f424833da65098bcef80ceaad330</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>actual_return_date</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1a36f424833da65098bcef80ceaad330</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>additional_comments</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1e36f424833da65098bcef80ceaad330</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>assigned_to</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1236f424833da65098bcef80ceaad331</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>date_requested</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1636f424833da65098bcef80ceaad331</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>delivery_information</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1a36f424833da65098bcef80ceaad331</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>expected_return_date</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1e36f424833da65098bcef80ceaad331</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>location</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1236f424833da65098bcef80ceaad332</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>request_number</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1636f424833da65098bcef80ceaad332</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>return_notes</element>
+            <list_id display_value="x_1763676_lva_vehicle_tracker" element="NULL" name="x_1763676_lva_vehicle_tracker" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">9a36f424833da65098bcef80ceaad32f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_id>1a36f424833da65098bcef80ceaad332</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1763676_lva_vehicle_tracker</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-25 13:53:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9a36f424833da65098bcef80ceaad32f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1763676_lva_vehicle_tracker</sys_name>
+            <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+            <sys_update_name>sys_ui_list_x_1763676_lva_vehicle_tracker_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-25 13:53:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

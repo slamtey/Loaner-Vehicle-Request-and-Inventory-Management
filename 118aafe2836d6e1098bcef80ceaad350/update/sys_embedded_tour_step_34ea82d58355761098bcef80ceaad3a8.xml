@@ -6,7 +6,7 @@
         <action_target_ref/>
         <active>true</active>
         <content><![CDATA[Follow this simple guide to submit an order for your loaner vehicle.]]></content>
-        <guide display_value="Apex Vehicle Services Tour- Submit Order Tour">de38ca958355761098bcef80ceaad308</guide>
+        <guide display_value="Rent a Car Tour">de38ca958355761098bcef80ceaad308</guide>
         <implicit>false</implicit>
         <link/>
         <name>Introduction</name>

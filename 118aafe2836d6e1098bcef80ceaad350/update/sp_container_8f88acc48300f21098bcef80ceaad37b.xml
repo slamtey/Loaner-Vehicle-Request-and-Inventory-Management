@@ -9,7 +9,7 @@
         <name>Apex Vehicle Services Knowledge Base - Container 2</name>
         <order>2</order>
         <semantic_tag/>
-        <sp_page display_value="apex_vehicle_services_knowlege_base">6884ec408300f21098bcef80ceaad3e2</sp_page>
+        <sp_page display_value="apex_vehicle_services_knowledge_base">6884ec408300f21098bcef80ceaad3e2</sp_page>
         <subheader>false</subheader>
         <sys_class_name>sp_container</sys_class_name>
         <sys_created_by>admin</sys_created_by>

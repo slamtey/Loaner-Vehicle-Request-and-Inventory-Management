@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_guide">
+    <sys_embedded_tour_guide action="DELETE">
+        <active>true</active>
+        <additional_parameters>sysparm_tour_id=412212918395761098bcef80ceaad3a8</additional_parameters>
+        <autolaunch_order>0</autolaunch_order>
+        <context>lvri?id=sc_cat_item&amp;gtd_portal_title=Apex Vehicle Services&amp;gtd_page_title=Catalog Item&amp;sysparm_tour_id=412212918395761098bcef80ceaad3a8</context>
+        <description/>
+        <has_concl>true</has_concl>
+        <has_intro>true</has_intro>
+        <name>Rent a Car Form Submission Tour</name>
+        <options/>
+        <roles/>
+        <route_parameters/>
+        <sn_created>false</sn_created>
+        <sp_page display_value="sc_cat_item">9f12251147132100ba13a5554ee490f4</sp_page>
+        <sp_portal display_value="Apex Vehicle Services">025e496f83db629098bcef80ceaad3e1</sp_portal>
+        <status>draft</status>
+        <sys_class_name>sys_embedded_tour_guide</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 04:10:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>412212918395761098bcef80ceaad3a8</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Rent a Car Form Submission Tour</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_embedded_tour_guide_412212918395761098bcef80ceaad3a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 04:23:40</sys_updated_on>
+        <tour_id>TOUR0000035</tour_id>
+        <type>service_portal</type>
+    </sys_embedded_tour_guide>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sys_embedded_tour_guide_412212918395761098bcef80ceaad3a8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_guide"><sys_embedded_tour_guide action="INSERT_OR_UPDATE"><active>true</active><additional_parameters>sysparm_tour_id=412212918395761098bcef80ceaad3a8</additional_parameters><autolaunch_order>0</autolaunch_order><context>lvri?id=sc_cat_item&amp;gtd_portal_title=Apex Vehicle Services&amp;gtd_page_title=Catalog Item&amp;sysparm_tour_id=412212918395761098bcef80ceaad3a8</context><description/><has_concl>true</has_concl><has_intro>true</has_intro><name>Rent a Car Form Submission Tour</name><options/><roles/><route_parameters/><sn_created>false</sn_created><sp_page display_value="sc_cat_item">9f12251147132100ba13a5554ee490f4</sp_page><sp_portal display_value="Apex Vehicle Services">025e496f83db629098bcef80ceaad3e1</sp_portal><status>draft</status><sys_class_name>sys_embedded_tour_guide</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-18 04:10:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>412212918395761098bcef80ceaad3a8</sys_id><sys_mod_count>4</sys_mod_count><sys_name>Rent a Car Form Submission Tour</sys_name><sys_overrides/><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope><sys_update_name>sys_embedded_tour_guide_412212918395761098bcef80ceaad3a8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-18 04:23:40</sys_updated_on><tour_id>TOUR0000035</tour_id><type>service_portal</type></sys_embedded_tour_guide></record_update>]]></payload>
+        <payload_hash>-1803024177</payload_hash>
+        <record_name>Rent a Car Form Submission Tour</record_name>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 04:23:41</sys_created_on>
+        <sys_id>e1251ed58395761098bcef80ceaad30f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a953440c60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 04:23:41</sys_updated_on>
+        <type>Guided Tour</type>
+        <update_guid>a9251ed5809576109e85c23d7763840e</update_guid>
+        <update_guid_history>a9251ed5809576109e85c23d7763840e:-1803024177,96c4da553a9576108e6f27f3e108378b:-1431586765,41149e552a9576102d058824488c6576:-113398724,21b25e9156957610d014140a09d2dd96:757642639,8d22129111957610c4a4e4210acd89a9:1417897266</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 04:26:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_embedded_tour_guide">sys_embedded_tour_guide</sys_db_object>
+        <sys_id>153cd82da0414c0087b83090dc35a684</sys_id>
+        <sys_metadata>412212918395761098bcef80ceaad3a8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Rent a Car Form Submission Tour</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sys_embedded_tour_guide_412212918395761098bcef80ceaad3a8</sys_update_name>
+        <sys_update_version display_value="sys_embedded_tour_guide_412212918395761098bcef80ceaad3a8">e1251ed58395761098bcef80ceaad30f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 04:26:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

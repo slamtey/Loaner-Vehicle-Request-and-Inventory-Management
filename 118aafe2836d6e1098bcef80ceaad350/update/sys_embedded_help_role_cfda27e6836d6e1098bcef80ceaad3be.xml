@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1763676_lva.lva_user" name="x_1763676_lva.lva_user">87da27e6836d6e1098bcef80ceaad3bb</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-19 21:55:05</sys_created_on>
+        <sys_id>cfda27e6836d6e1098bcef80ceaad3be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>87da27e6836d6e1098bcef80ceaad3bb</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_embedded_help_role_cfda27e6836d6e1098bcef80ceaad3be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-19 21:55:05</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

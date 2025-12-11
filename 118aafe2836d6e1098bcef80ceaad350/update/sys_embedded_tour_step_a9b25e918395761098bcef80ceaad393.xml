@@ -6,7 +6,7 @@
         <action_target_ref/>
         <active>true</active>
         <content><![CDATA[Follow this simple guide to fill out the form and submit order for your rental car.]]></content>
-        <guide display_value="Rent a Car Form Submission Tour">412212918395761098bcef80ceaad3a8</guide>
+        <guide/>
         <implicit>false</implicit>
         <link/>
         <name>Introduction</name>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_topic_language">
+    <sys_cs_topic_language action="DELETE">
+        <cs_topic_id display_value="_PRVW__06df74b750634cf7894ea346220f48d6">be789c0983d5f21098bcef80ceaad3ec</cs_topic_id>
+        <language_code>en</language_code>
+        <nlu_entities>[{"variable_name":"option_to_loan_a_vehicle","nlu_entity":"","nlu_entity_label":""},{"variable_name":"text_prompt_option","nlu_entity":"","nlu_entity_label":""}]</nlu_entities>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider>
+        <sys_class_name>sys_cs_topic_language</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-17 00:40:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>7a789c0983d5f21098bcef80ceaad3f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_cs_topic_language_7a789c0983d5f21098bcef80ceaad3f2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-17 00:40:31</sys_updated_on>
+    </sys_cs_topic_language>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</application>
+        <file_path/>
+        <instance_id>5c7260b4dbbabd50ae4c9027c5961939</instance_id>
+        <instance_name>dev225778</instance_name>
+        <name>sys_cs_topic_language_7a789c0983d5f21098bcef80ceaad3f2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_topic_language"><sys_cs_topic_language action="INSERT_OR_UPDATE"><cs_topic_id display_value="_PRVW__06df74b750634cf7894ea346220f48d6">be789c0983d5f21098bcef80ceaad3ec</cs_topic_id><language_code>en</language_code><nlu_entities>[{"variable_name":"option_to_loan_a_vehicle","nlu_entity":"","nlu_entity_label":""},{"variable_name":"text_prompt_option","nlu_entity":"","nlu_entity_label":""}]</nlu_entities><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider><sys_class_name>sys_cs_topic_language</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-17 00:40:31</sys_created_on><sys_domain>global</sys_domain><sys_id>7a789c0983d5f21098bcef80ceaad3f2</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope><sys_update_name>sys_cs_topic_language_7a789c0983d5f21098bcef80ceaad3f2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-17 00:40:31</sys_updated_on></sys_cs_topic_language></record_update>]]></payload>
+        <payload_hash>-1473612381</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>847bcd2b83db629098bcef80ceaad33d</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-17 00:40:31</sys_created_on>
+        <sys_id>b6789c0983d5f21098bcef80ceaad3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a8f4194ba0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-17 00:40:31</sys_updated_on>
+        <type>CS Topic Language</type>
+        <update_guid>ba789c099ed5f21054cad8a9913194f3</update_guid>
+        <update_guid_history>ba789c099ed5f21054cad8a9913194f3:-1473612381</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-17 12:42:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_cs_topic_language">sys_cs_topic_language</sys_db_object>
+        <sys_id>4b90c5dd8cff4768856e5a5333560d90</sys_id>
+        <sys_metadata>7a789c0983d5f21098bcef80ceaad3f2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_scope_delete display_value="">13f2e51122cf4438849e34fd17cdf844</sys_scope_delete>
+        <sys_update_name>sys_cs_topic_language_7a789c0983d5f21098bcef80ceaad3f2</sys_update_name>
+        <sys_update_version display_value="sys_cs_topic_language_7a789c0983d5f21098bcef80ceaad3f2">b6789c0983d5f21098bcef80ceaad3f4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-17 12:42:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

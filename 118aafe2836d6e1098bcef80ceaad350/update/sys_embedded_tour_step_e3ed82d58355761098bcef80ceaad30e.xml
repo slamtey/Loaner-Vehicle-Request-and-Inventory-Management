@@ -6,7 +6,7 @@
         <action_target_ref/>
         <active>true</active>
         <content><![CDATA[Tour is complete!]]></content>
-        <guide display_value="Apex Vehicle Services Tour- Submit Order Tour">de38ca958355761098bcef80ceaad308</guide>
+        <guide display_value="Rent a Car Tour">de38ca958355761098bcef80ceaad308</guide>
         <implicit>false</implicit>
         <link/>
         <name>Conclusion</name>

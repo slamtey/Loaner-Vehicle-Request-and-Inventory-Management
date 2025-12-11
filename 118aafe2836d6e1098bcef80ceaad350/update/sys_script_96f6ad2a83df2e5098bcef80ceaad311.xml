@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1763676_lva_vehicle_servicing</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_1763676_lva_vehicle_servicing">ticket_statusCHANGESTOClosed^EQ<item display_value="Closed" endquery="false" field="ticket_status" goto="false" newquery="false" operator="CHANGESTO" or="false" value="Closed"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Sync Tracker When Ticket Closes</name>
+        <order>400</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	// Add your code here
+
+	var tracker = new GlideRecord('x_1763676_lva_vehicle_tracker'); // Create a variable for the current sys_id of the Vehicle Tracker record, name is 'tracker' AND a variable for a new GlideRecord on the Vehicle Tracker table.
+
+	if (tracker.get(current.vehicle_tracker)) { // Create a combined 'if statement' for the Variable created above ie 'tracker' and another 'if statement' on the Vehicle Tracker GlideRecord to get the current Vehicle Tracker record. 
+		tracker.vehicle_status = current.vehicle_status; // Set the value of the 'vehicle status' field on the GlideRecord to the current 'vehicle status' on the Vehicle Servicing table. 
+		tracker.tracker_status = 'Closed'; // Set the value of the 'tracker status' field to 'Closed' on the GlideRecord.
+		tracker.update(); //Update the GlideRecord.
+	}
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 12:10:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>96f6ad2a83df2e5098bcef80ceaad311</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Sync Tracker When Ticket Closes</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+        <sys_update_name>sys_script_96f6ad2a83df2e5098bcef80ceaad311</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 13:16:43</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=96f6ad2a83df2e5098bcef80ceaad311"/>
+</record_update>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="reason_for_rescheduling" label="Reason for Rescheduling" language="en" table="x_1763676_lva_vehicle_tracker">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>reason_for_rescheduling</element>
+            <help/>
+            <hint/>
+            <label>Reason for Rescheduling</label>
+            <language>en</language>
+            <name>x_1763676_lva_vehicle_tracker</name>
+            <plural>Reason for Reschedulings</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-20 15:41:41</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Reason for Rescheduling</sys_name>
+            <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1763676_lva">118aafe2836d6e1098bcef80ceaad350</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Vehicle Request and Inventory">118aafe2836d6e1098bcef80ceaad350</sys_scope>
+            <sys_update_name>sys_documentation_x_1763676_lva_vehicle_tracker_reason_for_rescheduling_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-20 15:41:41</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

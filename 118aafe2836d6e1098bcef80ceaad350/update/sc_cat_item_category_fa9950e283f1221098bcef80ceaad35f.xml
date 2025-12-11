@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
     <sc_cat_item_category action="INSERT_OR_UPDATE">
-        <sc_cat_item display_value="Return Reschedule">0fe754ee83b1221098bcef80ceaad3ac</sc_cat_item>
-        <sc_category display_value="Loaner Vehicle">bb799c2283f1221098bcef80ceaad379</sc_category>
+        <sc_cat_item display_value="Loaner Vehicle Return Reschedule Request">0fe754ee83b1221098bcef80ceaad3ac</sc_cat_item>
+        <sc_category display_value="Loaner Vehicle Reschedule Request">bb799c2283f1221098bcef80ceaad379</sc_category>
         <sys_class_name>sc_cat_item_category</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-05-31 16:56:33</sys_created_on>
